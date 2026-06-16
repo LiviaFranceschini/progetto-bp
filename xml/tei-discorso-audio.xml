@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Address to Scouts: Digital Edition and TEI Spoken Encoding</title>
+        <author ref="#BP">Robert Baden-Powell</author>
+        <respStmt>
+          <resp>Transcription and TEI encoding by</resp>
+          <name>Studente Esame Digital Humanities</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>BP Digital Archive Project</publisher>
+        <date when="2026">2026</date>
+        <availability>
+          <p>Available for educational and research purposes.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <recordingStmt>
+          <recording type="audio" xml:id="audio_source">
+            <p>Original gramophone audio recording of Lord Baden-Powell addressing the Scouts.</p>
+          </recording>
+        </recordingStmt>
+      </sourceDesc>
+    </fileDesc>
+    
+    <profileDesc>
+      <particDesc>
+        <person xml:id="BP" sex="1">
+          <persName>Robert Baden-Powell</persName>
+          <note>Founder of the Scout Movement</note>
+        </person>
+      </particDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+
+  <text>
+    <body>
+      <div type="speech" xml:lang="en" vocal="#audio_source">
+        <head>Baden-Powell's Address to Scouts</head>
+        
+        <!-- Block 1: Introduction and Promise Introduction -->
+        <u who="#BP" n="1">
+          <s>Brother Scouts.</s>
+          <s>I want to remind you in a very few words of what your duty is as Scouts.</s>
+          <s>Apart from merely living in camp, cooking your own grub, and playing Scout games, first of all, of course, you are trusted, on your honor, to do your best to carry out the Scout promise, which is:</s>
+        </u>
+        
+        <!-- The three points of the Scout Promise mapped as a structured list -->
+        <list type="ordered">
+          <item n="1">First, to do work for God and the King;</item>
+          <item n="2">Secondly, to help other people;</item>
+          <item n="3">Thirdly, to keep the Scout law.</item>
+        </list>
+        
+        <!-- Block 2: Leadership and Kitchener Quote -->
+        <u who="#BP" n="2">
+          <s>In addition to this, I want each one of you to help the great Scout movement by making yourself so good a Scout that you will later on be able to be a Scoutmaster yourself.</s>
+          <s>Remember what Lord Kitchener said to the Scouts: <quote type="spoken">"Once a Scout, always a Scout"</quote>.</s>
+        </u>
+        
+        <!-- Block 3: The Daily Good Turn -->
+        <u who="#BP" n="3">
+          <s>Don't forget a very important part of your duty is quite a small thing, and that is to do a good turn to somebody every day.</s>
+        </u>
+
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Braces for Scouts: Diplomatic Transcription and TEI Encoding</title>
+        <author ref="#BP">Robert Baden-Powell</author>
+        <respStmt>
+          <resp>Transcription, critical markup, and TEI encoding by</resp>
+          <name>Studente Esame Digital Humanities</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>BP Digital Archive Project</publisher>
+        <date when="2026">2026</date>
+        <availability>
+          <p>Disponibile per scopi didattici e di ricerca d'archivio.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>The Scout Association Heritage Collection</repository>
+            <idno>TSA_PER_122_1_2_246</idno>
+            <altIdentifier>
+              <idno>TSA PER 122 TC 037 Folder 003</idno>
+            </altIdentifier>
+          </msIdentifier>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <p>Documento cartaceo d'archivio, dattiloscritto a macchina tramite inchiostro nero con annotazioni e glosse aggiunte manualmente a penna.</p>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+
+  <text>
+    <body>
+      <div type="document-body">
+        
+        <head rend="underline" alig="left">BRACES FOR SCOUTS.</head>
+        
+        <p>
+          <add place="margin" style="handwritten" xml:id="add_q">Q</add>
+          We have not yet been able to solve the following problem - <lb/>
+          whether it is preferable:-
+        </p>
+        
+        <list type="ordered">
+          <item n="1">
+            That Scouts, rather than be squeezed into a belt tight <lb/>
+            enough to keep up the shorts, should suspend the belt <lb/>
+            by braces. (One must take into consideration the fact <lb/>
+            that the belt is usually weighed down by knife and hatchet, <lb/>
+            and sometimes axe).
+          </item>
+          <item n="2">
+            Or whether braces are bad for the shoulders of growing <lb/>
+            boys. <lb/>
+            Personally, I am in favour of braces, because they have <lb/>
+            usually no weight to support - except when the Scout is <lb/>
+            away on a long excursion.
+          </item>
+        </list>
+        
+        <space extent="2_lines"/>
+        
+        <p>
+          <add place="margin" style="handwritten" xml:id="add_a">A</add>
+          To a great extent this is a medical point - <lb/>
+          The general medical opinion is that for most physical exercises <lb/>
+          the belt is preferable, and for some essential.
+        </p>
+        
+        <p>
+          There is no doubt that belts are smarter than braces and <lb/>
+          give greater freedom to the body - The custom of hanging <lb/>
+          <choice>
+            <sic>impliments</sic>
+            <corr>implements</corr>
+          </choice> on the belt should be discouraged and is unnecessary, <lb/>
+          if not weighted the belt need not be very tight and should lodge <lb/>
+          on the hip bone.
+        </p>
+        
+        <p>
+          It also adds to the sense of 'Brotherhood' if as far as <lb/>
+          possible Scouts of different nations are as near as possible <lb/>
+          similarly attired and the belt 
+          <subst>
+            <del rend="overwrite">i</del>
+            <add place="inline">is</add>
+          </subst> an article in use all the <lb/>
+          World over.
+        </p>
+        
+        <metamark function="check" place="bottom-left" style="handwritten">✓</metamark>
+
+      </div>
+    </body>
+  </text>
+</TEI>

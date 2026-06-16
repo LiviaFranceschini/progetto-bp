@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Scouting for Boys - Trascrizione Digitale Parziale del Capitolo 1</title>
+            <author ref="https://viaf.org/viaf/122004815/">Robert Baden-Powell</author>
+         </titleStmt>
+         <publicationStmt>
+            <p>Rilasciato per fini didattici nel corso d'esame digitale.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Tratto dall'edizione originale del 1908 edita a Londra.</p>
+         </sourceDesc>
+      </fileDesc>
+  </teiHeader>
+  <text>
+      <body>
+         <div type="chapter" n="1">
+            <head>Scoutcraft</head>
+            <p>
+               Every boy wants to help his country in some way or another. 
+               This handbook is written by me, <persName ref="https://viaf.org/viaf/122004815/">Lord Baden-Powell</persName>, 
+               to show you how you can become a good citizen through the art of <term ref="http://id.loc.gov/authorities/subjects/sh85118844">Scouting</term>.
+            </p>
+            <p>
+               Remember the first tests we took at <placeName ref="https://www.geonames.org/2654388/brownsea-island.html">Brownsea Island</placeName> 
+               proved that outdoor life makes healthy minds in healthy bodies.
+            </p>
+         </div>
+      </body>
+  </text>
+</TEI>

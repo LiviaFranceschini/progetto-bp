@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Insieme dei Dati - BP Archive</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Il tuo CSS personalizzato -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">BP Digital Archive</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="catalogo.html">Catalogo</a></li>
+                    <li><a class="nav-link" href="biografia.html">Biografia</a></li>
+                    <li><a class="nav-link active" href="dati.html">Dati</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h2>Tabella Strutturata dei Dati e Riconciliazione</h2>
+        <p class="text-muted">Tabella dei Record di Autorità e Riconciliazione entità (persone, luoghi, concetti) per garantire il Linked Open Data (LOD).</p>
+
+        <!-- COMPONENTE 5: Tabella Strutturata Bootstrap con righe alternate -->
+        <table class="table table-striped table-hover border align-middle mt-4">
+            <thead class="table-dark">
+                <tr>
+                    <th>Nome Entità</th>
+                    <th>Tipologia</th>
+                    <th>Vocabolario Standard</th>
+                    <th>ID / URI di Riconciliazione</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Baden-Powell, Robert</strong></td>
+                    <td>Persona</td>
+                    <td>VIAF (Virtual International Authority File)</td>
+                    <td><a href="https://viaf.org/viaf/122004815/" target="_blank" class="badge bg-secondary text-decoration-none">viaf:122004815</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Scoutismo</strong></td>
+                    <td>Concetto / Soggetto</td>
+                    <td>LCSH (Library of Congress Subject Headings)</td>
+                    <td><a href="http://id.loc.gov/authorities/subjects/sh85118844" target="_blank" class="badge bg-secondary text-decoration-none">sh85118844</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Brownsea Island</strong></td>
+                    <td>Luogo</td>
+                    <td>GeoNames Authority</td>
+                    <td><a href="https://www.geonames.org/2654388/brownsea-island.html" target="_blank" class="badge bg-secondary text-decoration-none">geonames:2654388</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Mafeking (Sudafrica)</strong></td>
+                    <td>Luogo</td>
+                    <td>Wikidata Entity</td>
+                    <td><a href="https://www.wikidata.org/wiki/Q1922378" target="_blank" class="badge bg-secondary text-decoration-none">wd:Q1922378</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

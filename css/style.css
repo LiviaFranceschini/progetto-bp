@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+:root {
+    --bg-verdino: #8FBC8F;
+    --verde-scuro: #008000;
+    --box-bg: #FFFFFF; /* Sfondo bianco per le card per farle risaltare */
+    --text-dark: #2c3e2c; /* Testo scuro per alta leggibilità */
+}
+
+body {
+    background-color: var(--bg-verdino);
+    color: var(--text-dark);
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* Titoli */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--verde-scuro);
+    font-weight: 700;
+}
+
+/* Stile Navbar */
+.navbar {
+    background-color: var(--verde-scuro) !important;
+}
+.navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #FFFFFF !important;
+}
+.nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+.nav-link:hover, .nav-link.active {
+    color: #FFFFFF !important;
+    font-weight: bold;
+}
+
+/* Stile Cards (Box di contenuto) */
+.card {
+    background-color: var(--box-bg);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 128, 0, 0.3); /* Ombra leggermente verde */
+}
+.card-text {
+    color: #555555;
+}
+
+/* Bottoni Personalizzati */
+.btn-custom, .btn-custom-solid {
+    background-color: var(--box-bg);
+    color: var(--verde-scuro);
+    border: 2px solid var(--verde-scuro);
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Effetto Hover richiesto: verde scuro */
+.btn-custom:hover, .btn-custom-solid:hover {
+    background-color: var(--verde-scuro);
+    color: #FFFFFF;
+}
+
+/* Stile Accordion (Menu a tendina del Catalogo) */
+.accordion-item {
+    background-color: var(--box-bg);
+    border: 1px solid var(--verde-scuro);
+    margin-bottom: 10px;
+    border-radius: 10px !important;
+    overflow: hidden;
+}
+.accordion-button {
+    background-color: #e6f2e6; /* Verdino molto chiaro */
+    color: var(--verde-scuro);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+.accordion-button:not(.collapsed) {
+    background-color: var(--verde-scuro);
+    color: #FFFFFF;
+    box-shadow: none;
+}
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: var(--verde-scuro);
+}
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+    object-position: center center; /* Di base centra l'immagine sia in orizzontale che in verticale */
+    border-bottom: 3px solid var(--verde-scuro);
+}
+
+.focus-alto {
+    object-position: center top !important;
+}
+
+.focus-basso {
+    object-position: center bottom !important;
+}
+
+/* Stile Tabs Navigazione Catalogo */
+.nav-tabs .nav-link {
+    color: #000000 !important;
+    background-color: rgba(255, 255, 255, 0.6);
+    border: none;
+    margin-right: 5px;
+    border-radius: 10px 10px 0 0;
+    font-weight: 600;
+}
+.nav-tabs .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+.nav-tabs .nav-link.active {
+    background-color: var(--verde-scuro);
+    color: #FFFFFF;
+}
+
+/* Tabella Personalizzata (Pagina Dati) */
+.table-custom {
+    background-color: var(--box-bg);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.table-custom th {
+    background-color: var(--verde-scuro);
+    color: #FFFFFF;
+}
+
+/* Timeline Custom CSS (per il catalogo) */
+.timeline-item {
+    border-left: 3px solid var(--verde-scuro);
+    padding-left: 20px;
+    margin-bottom: 30px;
+    position: relative;
+}
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -10px;
+    top: 0;
+    width: 17px;
+    height: 17px;
+    background-color: var(--verde-scuro);
+    border-radius: 50%;
+}
+.timeline-date { 
+    color: var(--verde-scuro); 
+    font-weight: bold; 
+}
+
+/* STILI COMPONENTI PER PAGINA AUDIO (ITEM-AUDIO.HTML) */
+
+.text-column {
+    background-color: var(--box-bg);
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 4px solid var(--verde-scuro);
+    height: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.verse-number {
+    color: var(--verde-scuro);
+    font-weight: bold;
+    font-size: 0.85em;
+    margin-right: 8px;
+    background-color: #e6f2e6; /* Sfondo verdino chiarissimo */
+    padding: 2px 6px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.tei-code {
+    background-color: #1e2b1e; /* Sfondo scuro foresta */
+    color: #a3e0a3; /* Testo verde chiaro stile codice */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--verde-scuro);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+    overflow-x: auto;
+    white-space: pre;
+    line-height: 1.5;
+}

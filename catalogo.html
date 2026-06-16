@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Catalogo - BP Archive</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #map { height: 500px; width: 100%; border-radius: 8px; border: 2px solid #FFD700; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">BP Digital Archive</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link active" href="catalogo.html">Catalogo</a></li>
+                    <li><a class="nav-link" href="biografia.html">Biografia</a></li>
+                    <li><a class="nav-link" href="dati.html">Dati</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        
+        <!-- Dashboard Riassuntiva -->
+        <div class="card p-4 mb-5 text-center shadow">
+            <h1 class="mb-3" style="color: var(--accent-gold);">Catalogo</h1>
+            <div class="text-center">
+            <img src="img/fotoBP.jpg" class="img-fluid rounded-circle shadow my-3" style="width: 200px; height: 200px; object-fit: cover; ">
+        </div>
+            <p>Esplora gli <strong>item fondamentali</strong> che tracciano la vita e l'opera di Robert Baden-Powell.</p>
+        </div>
+
+        <!-- Componente Tabs per separare i metodi di navigazione -->
+        <ul class="nav nav-tabs mb-4" id="catalogTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="list-tab" data-bs-toggle="tab" data-bs-target="#list" type="button" >Catalogo</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="map-tab" data-bs-toggle="tab" data-bs-target="#map-view" type="button">Naviga per Luogo</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="time-tab" data-bs-toggle="tab" data-bs-target="#time-view" type="button">Naviga per Tempo</button>
+            </li>
+        </ul>
+
+        <!-- Contenuto delle Tabs -->
+        <div class="tab-content" id="catalogTabsContent">
+            
+            <!-- VISTA 1: LISTA PRINCIPALE CON MENU A TENDINA (ACCORDION) -->
+            <div class="tab-pane fade show active" id="list" role="tabpanel">
+                
+                <div class="accordion" id="accordionCatalogo">
+
+                    <!-- SEZIONE SCRITTI -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTesti">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTesti" aria-expanded="true" aria-controls="collapseTesti">
+                                📖 Scritti e Documenti
+                            </button>
+                        </h2>
+                        <div id="collapseTesti" class="accordion-collapse collapse show" aria-labelledby="headingTesti" data-bs-parent="#accordionCatalogo">
+                            <div class="accordion-body">
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <img src="img/cintura.jpg" class="card-img-top" alt="Copertina Scouting for Boys">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Le bretelle dell'uniforme scout (1918)</h5>
+                                                <p class="card-text small">Visione di Baden-Powell sulla comodità di indossare una cintura al posto delle bretelle.</p>
+                                                <a href="item-scouting.html" class="btn btn-custom mt-auto">Analisi Dettagliata</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <img src="img/cossgrove.jpg" class="card-img-top" alt="Copertina Scouting for Boys">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Baden-Powell scrive a Cossgrove (1908)</h5>
+                                                <p class="card-text small">Lettera con cui Baden-Powell incoraggia Cossgrove a diffondere lo scoutismo in Nuova Zelanda.</p>
+                                                <a class="btn btn-custom mt-auto">Analisi Dettagliata</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <img src="img/lettera.jpg" class="card-img-top" alt="Copertina Scouting for Boys">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Lettera ad A.M. Methuen di Haslemere (1901)</h5>
+                                                <p class="card-text small">Lettera in cui Baden-Powell parla di suo nipote Norman Leggatt che aspira a una nomina a ufficiale nell'esercito.</p>
+                                                <a class="btn btn-custom mt-auto">Analisi Dettagliata</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SEZIONE IMMAGINI -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingImmagini">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseImmagini" aria-expanded="false" aria-controls="collapseImmagini">
+                                📷 Fotografie e Immagini Storiche
+                            </button>
+                        </h2>
+                        <div id="collapseImmagini" class="accordion-collapse collapse" aria-labelledby="headingImmagini" data-bs-parent="#accordionCatalogo">
+                            <div class="accordion-body">
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                            <div class="card h-100">
+                                                <img src="img/fotoBP.jpg" class="card-img-top" alt="BP in Sudafrica nel 1896">
+                                                <div class="card-body d-flex flex-column">
+                                                    <h5 class="card-title">Robert Baden-Powell in Sudafrica (1896)</h5>
+                                                    <p class="card-text small">Foto storica durante la campagna del Matabeleland.</p>
+                                                    <!-- Questo è il link che apre la pagina dei dati -->
+                                                    <a href="item-foto.html" class="btn btn-custom mt-auto">Analisi Dettagliata</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <img src="img/Robert_Baden-Powell.jpg" class="card-img-top focus-alto" alt="Robert Baden-Powell, 1st Baron Baden-Powell">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Ritratto di Robert Baden-Powell</h5>
+                                                <p class="card-text small">Hubert von Herkomer, Robert Baden-Powell, Primo Barone Baden-Powell, olio su tela.</p>
+                                                <a class="btn btn-custom mt-auto">Analisi Dettagliata</a>
+                                            </div>
+                                        </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="card h-100">
+                                            <img src="img/mafeking.jpg" class="card-img-top focus-alto" alt="Mafeking">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Robert Baden-Powell Colonnello a Mafeking (1899)</h5>
+                                                <p class="card-text small">Fotografia di Baden-Powell mentre è colonnello durante l'assedio di Mafeking</p>
+                                                <a class="btn btn-custom mt-auto">Analisi Dettagliata</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SEZIONE VIDEO -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingVideo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseVideo" aria-expanded="false" aria-controls="collapseVideo">
+                                🎬 Contenuti Video
+                            </button>
+                        </h2>
+                        <div id="collapseVideo" class="accordion-collapse collapse" aria-labelledby="headingVideo" data-bs-parent="#accordionCatalogo">
+                            <div class="accordion-body">
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <img src="img/video.jpg" class="card-img-top" alt="Bobina Video">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Baden-Powell parla del Jamboree del 1929</h5>
+                                                <p class="card-text small">Ripresa d'epoca del 3° Jamboree mondiale ad Arrowe Park.</p>
+                                                <a href="https://youtu.be/ygBQ9yyau7k?si=qoGX4m1Fct_T-DJ7" class="btn btn-custom mt-auto">Vai al video</a> 
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <img src="img/video1.jpg" class="card-img-top" alt="Bobina Video">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Baden-Powell tra i Boyscout</h5>
+                                                <p class="card-text small">Alcune riprese di Baden-Powell con diversi gruppi di Boyscout.</p>
+                                                <a class="btn btn-custom mt-auto">Vai al video</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SEZIONE AUDIO -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingAudio">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAudio" aria-expanded="false" aria-controls="collapseAudio">
+                                🔊 Contenuti Audio
+                            </button>
+                        </h2>
+                        <div id="collapseAudio" class="accordion-collapse collapse" aria-labelledby="headingAudio" data-bs-parent="#accordionCatalogo">
+                            <div class="accordion-body">
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <img src="img/suono.jpg" class="card-img-top" alt="Bobina Audio">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Discorso agli scout (1918)</h5>            
+                                                <a href="audio/file-01.rm" class="btn btn-custom mt-auto">Scarica l'audio</a> 
+                                                <p>
+                                                </p>
+                                                <a href="item-audio.html" class="btn btn-custom mt-auto">Trascrizione e traduzione</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card h-100">
+                                            <img src="img/suono.jpg" class="card-img-top" alt="Bobina Audio">
+                                            <div class="card-body d-flex flex-column">
+                                                <h5 class="card-title">Discorso a capi e commissari (1922)</h5>
+                                                <a class="btn btn-custom mt-auto">Scarica l'audio</a> 
+                                                <p>
+                                                </p>
+                                                <a class="btn btn-custom mt-auto">Trascrizione e traduzione</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> <!-- Fine Accordion -->
+            </div>
+
+            <!-- VISTA 2: MAPPA LEAFLET -->
+            <div class="tab-pane fade" id="map-view" role="tabpanel">
+                <div class="card p-3">
+                    <h3 class="mb-3 text-warning">Mappa Interattiva</h3>
+                    <p class="small text-white">I luoghi di pubblicazione o svolgimento degli item presenti nel catalogo.</p>
+                    <div id="map"></div>
+                </div>
+            </div>
+
+            <!-- VISTA 3: LINEA DEL TEMPO -->
+            <div class="tab-pane fade" id="time-view" role="tabpanel">
+                <div class="card p-4">
+                    <h3 class="mb-4 text-warning">Cronologia degli Item</h3>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">1899</div>
+                        <h5>Aids to Scouting & Assedio di Mafeking</h5>
+                        <p class="small text-white">I primi approcci educativi attraverso il manuale militare.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1907</div>
+                        <h5>Campo di Brownsea Island</h5>
+                        <p class="small text-white">L'esperimento pratico con 20 ragazzi.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1908</div>
+                        <h5>Pubblicazione di Scouting for Boys</h5>
+                        <p class="small text-white">La nascita ufficiale del movimento. <a href="item-scouting.html" class="text-warning">Vai all'analisi</a></p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1929</div>
+                        <h5>3° Jamboree Mondiale (Arrowe Park)</h5>
+                        <p class="small text-white">L'apogeo del movimento prima della guerra.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1941</div>
+                        <h5>Ultimo Messaggio</h5>
+                        <p class="small text-white">La morte di BP in Kenya e il testamento spirituale.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script Bootstrap e Leaflet -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // Inizializzazione Mappa
+        var map = L.map('map').setView([20.0, 10.0], 2); 
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap'
+        }).addTo(map);
+
+        // Marker Spaziali
+        L.marker([-25.86, 25.64]).addTo(map).bindPopup('<b>Mafeking (Sudafrica)</b><br>Assedio (1899)');
+        L.marker([50.689, -1.964]).addTo(map).bindPopup('<b>Brownsea Island (UK)</b><br>Primo campo (1907)');
+        L.marker([51.507, -0.127]).addTo(map).bindPopup('<b>Londra (UK)</b><br>Scouting for Boys (1908)');
+        L.marker([51.650, 0.001]).addTo(map).bindPopup('<b>Gilwell Park (UK)</b><br>Wood Badge (1919)');
+        L.marker([-0.416, 36.950]).addTo(map).bindPopup('<b>Nyeri (Kenya)</b><br>Ultimi anni e morte (1941)');
+
+        // Fix mappa in background (Bootstrap tabs bug)
+        document.getElementById('map-tab').addEventListener('shown.bs.tab', function (e) {
+            map.invalidateSize();
+        });
+    </script>
+</body>
+</html>

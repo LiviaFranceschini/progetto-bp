@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisi Item: BP in Sudafrica - BP Archive</title>
+    <!-- Metadati DC in Head -->
+    <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+    <meta name="DC.title" content="Robert Baden-Powell in South Africa, 1896">
+    <meta name="DC.date" content="1896">
+    <meta name="DC.type" content="Image">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">BP Digital Archive</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link active" href="catalogo.html">Catalogo</a></li>
+                    <li><a class="nav-link" href="biografia.html">Biografia</a></li>
+                    <li><a class="nav-link" href="dati.html">Dati</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row">
+            <!-- Colonna Principale: Immagine e Metadati -->
+            <div class="col-md-8">
+                <h2 style="color: var(--accent-gold);">Robert Baden-Powell in South Africa, 1896</h2>
+                <hr style="border-color: var(--accent-gold);">
+
+                <!-- Visualizzazione Immagine -->
+                <div class="text-center mb-4">
+                    <img src="img/fotoBP.jpg">
+                        <dd class="text-muted mt-2 small"><a href="https://commons.wikimedia.org/wiki/File:Robert_Baden-Powell_in_South_Africa,_1896_(2).jpg" target="_blank" style="color: var(--verde-scuro); font-weight: 600;">Fonte originale: Wikimedia Commons (Pubblico Dominio)</a></dd>
+                 </div>
+
+                <!-- Scheda Descrittiva HTML (Dublin Core) -->
+                <div class="p-4 border rounded mb-4 shadow-sm" style="background-color: #FFFFFF;">
+                    <h4 style="color: var(--accent-gold);">Scheda Descrittiva (Dublin Core)</h4>
+                    <dl class="row mt-3 text-black">
+                        <dt class="col-sm-3 text-black-50">Titolo (Title):</dt> 
+                        <dd class="col-sm-9">Robert Baden-Powell in South Africa, 1896</dd>
+                        
+                        <dt class="col-sm-3 text-black-50">Creatore (Creator):</dt> 
+                        <dd class="col-sm-9">Sconosciuto</dd>
+                        
+                        <dt class="col-sm-3 text-black-50">Data (Date):</dt> 
+                        <dd class="col-sm-9">1896</dd>
+
+                        <dt class="col-sm-3 text-black-50">Soggetto (Subject):</dt> 
+                        <dd class="col-sm-9"><a href="http://id.loc.gov/authorities/subjects/sh85082046" target="_blank" style="color: var(--verde-scuro); font-weight: 600;">Guerra del Matabele (LCSH)</a></dd>
+                        
+                        <dt class="col-sm-3 text-black-50">Descrizione:</dt> 
+                        <dd class="col-sm-9">Ritratto fotografico di Baden-Powell durante la campagna in Africa australe. In questo periodo inizia a codificare le tecniche di esplorazione ("scouting") e adotta il caratteristico cappello Stetson.</dd>
+
+                        <dt class="col-sm-3 text-black-50">Tipo (Type):</dt> 
+                        <dd class="col-sm-9">Image (Still Image)</dd>
+
+                        <dt class="col-sm-3 text-black-50">Formato (Format):</dt> 
+                        <dd class="col-sm-9">image/jpeg</dd>
+                    </dl>
+                </div>
+
+                <!-- Link ai file XML -->
+                <div class="mb-4">
+                    <h5 style="color: var(--accent-gold);">Download Metadati</h5>
+                    <a href="xml/dc_item_foto.xml" class="btn btn-custom-solid mt-2" download>Scarica XML / Dublin Core</a>
+                </div>
+            </div>
+
+            <!-- Colonna Laterale: Navigazione Contestuale (Componente Aside) -->
+            <aside class="col-md-4 border-start border-secondary ps-4">
+                <div class="card p-3 shadow-sm mb-4" style="background-color: var(--box-bg); border-left: 4px solid var(--verde-scuro);">
+                <h4 style="color: var(--accent-gold);">Oggetti Correlati</h4>
+                <p class="small text-muted">Esplora altri item legati allo stesso periodo o tematica.</p>
+                
+                <div class="list-group" style="background-color: transparent;">
+                    <a href="#" class="list-group-item list-group-item-action mb-2" style="background-color: var(--box-blue); color: var(--text-main); border: 1px solid var(--accent-gold); border-radius: 8px;">
+                        <span class="badge bg-primary mb-1">Testo</span>
+                        <h6 class="mb-1">Aids to Scouting (1899)</h6>
+                        <small>Il manuale militare scritto poco dopo questa campagna.</small>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action mb-2" style="background-color: var(--box-blue); color: var(--text-main); border-radius: 8px;">
+                        <span class="badge bg-success mb-1">Immagine</span>
+                        <h6 class="mb-1">Robert Baden-Powell Colonnello a Mafeking (1899)</h6>
+                        <small>Un'altra foto storica del periodo sudafricano.</small>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
